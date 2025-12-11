@@ -1,0 +1,25 @@
+spring:
+  datasource:
+    driver-class-name: com.mysql.cj.jdbc.Driver
+    url: jdbc:mysql://localhost:3306/big_event?useUnicode=true&characterEncoding=utf8&useSSL=false&serverTimezone=Asia/Shanghai&allowPublicKeyRetrieval=true
+    username: root
+    password: 123456
+  data:
+    redis:
+      host: 192.168.2.59
+      port: 6379
+      password: 123456
+      database: 0
+
+
+#sql ????
+logging:
+  level:
+    com.it.bigevent.mapper: debug
+
+mybatis:
+  mapper-locations: classpath:mapper/*.xml
+  type-aliases-package: com.it.bigevent.dom
+  configuration:
+    map-underscore-to-camel-case: true
+
